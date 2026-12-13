@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="40" role="img" aria-label="Hello, I'm Hanif. I build data pipelines. I automate work with AI agents.">
+<rect width="1200" height="150" rx="20" fill="#0e1b1e"/>
+<clipPath id="c0"><rect x="72" y="30" height="90" width="0"><animate attributeName="width" values="0;408;408;0;0" keyTimes="0.0000;0.1500;0.2833;0.3332;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="72" y="90" fill="#e8f1f0" textLength="408" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Hello, I'm Hanif.</text>
+<rect y="54" width="14" height="44" fill="#f2b544" opacity="0"><animate attributeName="x" values="78;486;486;78;78" keyTimes="0.0000;0.1500;0.2833;0.3332;1" dur="12.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;0" keyTimes="0.0000;0.3333;0.6667" calcMode="discrete" dur="12.0s" repeatCount="indefinite"/></rect>
+<clipPath id="c1"><rect x="72" y="30" height="90" width="0"><animate attributeName="width" values="0;0;552;552;0;0" keyTimes="0;0.3333;0.4833;0.6167;0.6666;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="72" y="90" fill="#e8f1f0" textLength="552" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">I build data pipelines.</text>
+<rect y="54" width="14" height="44" fill="#f2b544" opacity="0"><animate attributeName="x" values="78;78;630;630;78;78" keyTimes="0;0.3333;0.4833;0.6167;0.6666;1" dur="12.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.3333;0.6667" calcMode="discrete" dur="12.0s" repeatCount="indefinite"/></rect>
+<clipPath id="c2"><rect x="72" y="30" height="90" width="0"><animate attributeName="width" values="0;0;744;744;0" keyTimes="0;0.6667;0.8167;0.9500;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="72" y="90" fill="#e8f1f0" textLength="744" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">I automate work with AI agents.</text>
+<rect y="54" width="14" height="44" fill="#f2b544" opacity="0"><animate attributeName="x" values="78;78;822;822;78" keyTimes="0;0.6667;0.8167;0.9500;1" dur="12.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.3333;0.6667" calcMode="discrete" dur="12.0s" repeatCount="indefinite"/></rect>
+</svg>

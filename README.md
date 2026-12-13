@@ -1,5 +1,7 @@
 ![Hanif Darmawan: data, AI and automation](banner.svg)
 
+![Hello, I'm Hanif](hello.svg)
+
 Hi, I'm Hanif. I build data pipelines and AI agents, and I turn raw tables into things people can act on.
 
 Informatics Engineering graduate from Brawijaya University, now working in data, AI and automation.
@@ -18,6 +20,15 @@ Informatics Engineering graduate from Brawijaya University, now working in data,
 **Deliver**<br>
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+### Snake eating my commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hanifdrmawn/hanifdrmawn/output/snake-dark.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/hanifdrmawn/hanifdrmawn/output/snake.svg">
+</picture>
+
 ### Find me
 
 [Portfolio](https://hanifdrmawn.github.io) · [LinkedIn](https://www.linkedin.com/in/hanifdrmawn/) · [Email](mailto:darmawanhanif.hd@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=hanifdrmawn&label=Profile+views&color=11716d&style=for-the-badge)
