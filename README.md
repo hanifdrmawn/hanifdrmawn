@@ -26,6 +26,6 @@ Informatics Engineering graduate from Brawijaya University, now working in data,
 
 ### Find me
 
-[Portfolio](https://hanifdrmawn.github.io) · [LinkedIn](https://www.linkedin.com/in/hanifdrmawn/) · [Email](mailto:darmawanhanif.hd@gmail.com)
+[![Portfolio](links/portfolio.svg)](https://hanifdrmawn.github.io) [![LinkedIn](links/linkedin.svg)](https://www.linkedin.com/in/hanifdrmawn/) [![Email](links/email.svg)](mailto:darmawanhanif.hd@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=hanifdrmawn&label=Profile+views&color=11716d&style=for-the-badge)
