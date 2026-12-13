@@ -22,7 +22,7 @@ Informatics Engineering graduate from Brawijaya University, now working in data,
 
 ### Snake eating my name
 
-![A snake eating blocks that spell HANIF](snake-name.svg)
+![A snake eating blocks that spell HANIF](snake-route.svg)
 
 ### Find me
 
