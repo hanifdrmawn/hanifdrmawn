@@ -1,16 +1,23 @@
-## Hi there 👋
+![Hanif Darmawan: data, AI and automation](banner.svg)
 
-<!--
-**hanifdrmawn/hanifdrmawn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Hanif. I build data pipelines and AI agents, and I turn raw tables into things people can act on.
 
-Here are some ideas to get you started:
+Informatics Engineering graduate from Brawijaya University, now working in data, AI and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Toolbox
+
+**Query**<br>
+![SQL](https://img.shields.io/badge/SQL-11716D?style=for-the-badge) ![Apache Impala](https://img.shields.io/badge/Apache%20Impala-11716D?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+**Model**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Automate**<br>
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge) ![AI agents](https://img.shields.io/badge/AI%20agents-11716D?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-11716D?style=for-the-badge)
+
+**Deliver**<br>
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### Find me
+
+[Portfolio](https://hanifdrmawn.github.io) · [LinkedIn](https://www.linkedin.com/in/hanifdrmawn/) · [Email](mailto:darmawanhanif.hd@gmail.com)
