@@ -20,12 +20,9 @@ Informatics Engineering graduate from Brawijaya University, now working in data,
 **Deliver**<br>
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-### Snake eating my commits
+### Snake eating my name
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hanifdrmawn/hanifdrmawn/output/snake-dark.svg">
-  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/hanifdrmawn/hanifdrmawn/output/snake.svg">
-</picture>
+![A snake eating blocks that spell HANIF](snake-name.svg)
 
 ### Find me
 
